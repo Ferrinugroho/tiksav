@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b0b17" />
+  <title>TikSave - Download TikTok Tanpa Watermark</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+  </div>
+
+  <header class="nav">
+    <div class="logo"><span class="logo-ic">▶</span> Tik<b>Save</b></div>
+    <span class="pill">100% Gratis</span>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <span class="badge">✨ Tanpa watermark · Tanpa login</span>
+      <h1>Download <span class="grad">TikTok</span><br />dalam sekali klik</h1>
+      <p class="lead">Simpan video, foto slide, dan audio TikTok tanpa watermark. Cepat, rapi, dan langsung dari browser.</p>
+    </section>
+
+    <!-- Banner sponsor atas -->
+    <div id="adTop" class="ad-banner"></div>
+
+    <form id="form" class="card search">
+      <div class="field">
+        <span class="field-ic">🔗</span>
+        <input id="url" type="url" placeholder="Tempel link TikTok di sini..." required autocomplete="off" />
+        <button type="button" id="paste" class="chip">📋 Paste</button>
+      </div>
+      <button type="submit" id="go" class="btn main">
+        <span class="btn-txt">⬇ Download</span>
+        <span class="spinner"></span>
+      </button>
+    </form>
+
+    <p id="status" class="status" hidden></p>
+
+    <section id="result" class="card result" hidden>
+      <div class="media">
+        <img id="cover" alt="" />
+        <span class="media-tag">Siap diunduh</span>
+      </div>
+      <div class="info">
+        <h2 id="title"></h2>
+        <p id="author" class="author"></p>
+
+        <div id="videoBtns" class="btns">
+          <button id="dlSd" class="btn main">⬇ Video HD <small>Gratis</small></button>
+          <button id="dlHd" class="btn gold">⭐ Video UHD <small>Lihat iklan</small></button>
+          <button id="dlMp3" class="btn soft">🎵 Audio MP3</button>
+        </div>
+
+        <div id="photos" hidden>
+          <p class="photo-title">🖼 Foto / slide · <span id="count"></span></p>
+          <div id="grid" class="grid"></div>
+          <button id="dlAll" class="btn soft">⬇ Download semua foto</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feat"><span>🚫</span><h3>Tanpa Watermark</h3><p>Hasil bersih tanpa logo TikTok.</p></div>
+      <div class="feat"><span>⚡</span><h3>Cepat</h3><p>Proses dalam hitungan detik.</p></div>
+      <div class="feat"><span>🎞</span><h3>HD Gratis</h3><p>UHD tersedia setelah lihat iklan.</p></div>
+    </section>
+
+    <section class="card steps">
+      <h3>Cara pakai</h3>
+      <ol>
+        <li><b>1</b><span>Buka TikTok, tekan <em>Bagikan → Salin tautan</em>.</span></li>
+        <li><b>2</b><span>Tempel link di kolom di atas, lalu klik <em>Download</em>.</span></li>
+        <li><b>3</b><span>Pilih kualitas video atau foto yang kamu mau.</span></li>
+      </ol>
+    </section>
+
+    <!-- Banner sponsor bawah -->
+    <div id="adBottom" class="ad-banner"></div>
+
+    <!-- Pasang iklan -->
+    <section class="card advertise">
+      <h3>📣 Mau pasang iklan di sini?</h3>
+      <p>Jangkau pengunjung TikSave dengan banner kamu. Hubungi kami untuk harga dan slot yang tersedia.</p>
+      <div class="row">
+        <a id="mailBtn" class="btn main">✉ Hubungi lewat Email</a>
+      </div>
+      <p id="mailText" class="mail-text"></p>
+    </section>
+
+    <p class="foot">Gunakan hanya untuk konten milik sendiri atau yang diizinkan pembuatnya.<br />TikSave tidak berafiliasi dengan TikTok.</p>
+  </main>
+
+  <!-- Modal iklan sebelum UHD -->
+  <div id="adModal" class="modal" hidden>
+    <div class="modal-box">
+      <span class="modal-badge">⭐ Buka kualitas UHD</span>
+      <div id="adSlot" class="ad-slot"></div>
+      <div class="bar"><div id="adBar" class="bar-fill"></div></div>
+      <p id="adTimer" class="timer">Tunggu 15 detik untuk membuka UHD...</p>
+      <button id="adClose" class="btn gold" disabled>Lanjut download UHD</button>
+      <button id="adCancel" class="btn soft">Batal</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="ads.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
